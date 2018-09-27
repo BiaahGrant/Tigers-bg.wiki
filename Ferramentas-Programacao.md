@@ -6,4 +6,26 @@
 
 Para ir com referência em imagens, no menu superior, ir em Meus Temas -> Importar Imagem
 Se quiser personalizar, tem como ir no campo alterar modo de cor clicar no campo e ir em Personalizado
-[21:57, 26/9/2018] Juliana Etec: Daí vc arrasta as bolinhas q tem na imagem e define as cores na paleta embaixo
+Depois você arrasta as bolinhas que tem na imagem e define as cores na paleta embaixo
+
+ 
+
+![Imagem1](https://drive.google.com/drive/folders/1LaZA-Zg92-1whz0thPqDXX6HK2m8zLTu?ogsrc=32)
+
+
+
+
+
+
+
+
+
+Importar imagem:
+
+ 
+
+ 
+
+ 
+
+ 
